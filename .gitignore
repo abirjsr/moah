@@ -1,0 +1,6 @@
+.next/
+node_modules/
+.vscode/
+*.log
+*.err.log
+next-env.d.ts
